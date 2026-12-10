@@ -3,6 +3,6 @@ layout: post
 title: initial post
 description:
 ---
-moon dump
+moon's dump
 
-![](Attachments/1052364637915463674.jpg)
+![moon dump](/assets/img/1052364637915463674.jpg)
