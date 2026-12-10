@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "3ff3067c78ae002b",
+        "id": "01c2bef80a074802",
         "type": "tabs",
         "children": [
           {
-            "id": "b973cf9ebf8e73e3",
+            "id": "c435dd5cc746bc6d",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -188,9 +188,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "b973cf9ebf8e73e3",
+  "active": "c435dd5cc746bc6d",
   "lastOpenFiles": [
-    "1052364637915463674 1.jpg",
-    "1052364637915463674.jpg"
+    "_posts/Attachments/1052364637915463674.jpg",
+    "_posts/Attachments",
+    "1052364637915463674.jpg",
+    "_posts/2026-12-10-initial-post.md",
+    "1052364637915463674 1.jpg"
   ]
 }
