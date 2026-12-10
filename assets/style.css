@@ -48,6 +48,12 @@ a:hover { text-decoration-color: var(--head); }
   font-size: .85rem;
 }
 
+.desc {
+  color: var(--muted);
+  font-size: .85rem;
+  opacity: .75;
+}
+
 ul, ol { padding-left: 1.25rem; }
 li { margin: .3rem 0; }
 
