@@ -1,6 +1,6 @@
 ---
 layout: post
-title: reading remote PEB.Ldr (without NtQueryInformationProcess)
+title: reading remote PEB.Ldr without NtQueryInformationProcess
 description:
 ---
 i used `NtQueryInformationProcess` to get the PEB of the remote process and then walk the module list from `PPEB->Ldr`. i recently realized that we can read the `PEB.Ldr` without `NtQueryInformationProcess` for a remote process. for all processes, ntdll is mapped from the same address and the `PEB.Ldr` is a global variable inside ntdll.
