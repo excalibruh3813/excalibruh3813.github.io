@@ -13,9 +13,8 @@
 html { background: var(--bg); }
 
 body {
-  max-width: 42rem;
-  margin: 0 auto;
-  padding: 4rem 1.25rem 6rem;
+  margin: 0;
+  padding: 4rem 2.5rem 6rem;
   background: var(--bg);
   color: var(--fg);
   font: 16px/1.7 ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace;
