@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026-12-10-initial-post.md",
+                "file": "_posts/2026-12-10-reading-remote-peb-ldr.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-10-initial-post"
+              "title": "2026-12-10-reading-remote-peb-ldr"
             }
           }
         ]
@@ -187,12 +187,14 @@
   },
   "active": "c435dd5cc746bc6d",
   "lastOpenFiles": [
+    "_posts/2026-12-10-initial-post.md",
+    "_posts/2026-12-10-reading-remote-peb-ldr.md",
+    "_posts/Untitled.md",
     "assets/img/1052364637915463674.jpg",
     "assets/img",
     "_posts/Attachments/1052364637915463674.jpg",
     "_posts/Attachments",
     "1052364637915463674.jpg",
-    "_posts/2026-12-10-initial-post.md",
     "1052364637915463674 1.jpg"
   ]
 }
